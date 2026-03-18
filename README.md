@@ -2,6 +2,9 @@
 
 An automated workflow built with **n8n** that tracks Google search rankings for multiple keywords daily, saves data to Google Sheets, and sends real-time Telegram alerts when rankings drop.
 
+<img width="1654" height="903" alt="image" src="https://github.com/user-attachments/assets/e70d884a-f2e5-4209-929e-20b950fdc7f9" />
+
+
 ---
 
 ## 🚀 What This Does
