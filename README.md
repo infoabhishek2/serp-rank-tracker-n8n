@@ -43,6 +43,4 @@ Google Sheets — Save Data
 IF Node — Position Drop Check
         ↓
 Telegram — Send Alert
-
-
-👤 Author: Abhishek K. Singh (Built as part of SEO Automation portfolio — combining 10 years of SEO & research experience with modern automation tools.)
+---
